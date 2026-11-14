@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merkletree"
+version = "0.1.0"
+description = "merkletree - A command-line Merkle tree and proof inclusion tool"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+merkletree = "merkletree.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
