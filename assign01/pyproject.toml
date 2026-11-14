@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashlab"
+version = "0.1.0"
+description = "hashlab - A command-line SHA-256 diagnostics tool"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+hashlab = "hashlab.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
