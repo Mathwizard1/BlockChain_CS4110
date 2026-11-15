@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "escrow"
+version = "0.1.0"
+description = "Solidity Escrow contract with OOP Python driver and pytest suite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "web3>=6.15.0",
+    "py-solc-x>=2.0.3",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0.0",
+    "hypothesis>=6.100.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
